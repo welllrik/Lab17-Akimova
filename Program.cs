@@ -64,3 +64,55 @@ int FindMin(int[] numbers)
 
     return min;
 }
+
+
+Console.WriteLine(FindIndex(scores, 80));
+Console.WriteLine(FindIndex(scores, 100));
+int FindIndex(int[] numbers, int target)
+{
+    for (int i = 0; i < numbers.Length; i++)
+    {
+        if (numbers[i] == target)
+        {
+            return i;
+        }
+    }
+
+    return -1;
+}
+
+
+// Анализатор результатов
+
+int[] aaa = new int[7];
+
+for (int i = 0; i < aaa.Length; i++)
+{
+    Console.Write($"Результат {i + 1}: ");
+    aaa[i] = Convert.ToInt32(Console.ReadLine());
+}
+
+Console.WriteLine();
+Console.WriteLine(">>> Анализ результатов <<<");
+Console.WriteLine();
+
+Console.WriteLine("Сумма: " + SumArray(scores));
+Console.WriteLine("Минимум: " + FindMin(scores));
+Console.WriteLine("Максимум: " + FindMax(scores));
+Console.WriteLine("Результатов 50 и больше: " + CountAtLeast(scores, 50));
+
+Console.Write("Какой результат найти: ");
+int target = Convert.ToInt32(Console.ReadLine());
+
+int foundIndex = FindIndex(scores, target);
+
+if (foundIndex == -1)
+{
+    Console.WriteLine("Результат не найден");
+}
+else
+{
+    Console.WriteLine("Первый индекс: " + foundIndex);
+}
+
+
