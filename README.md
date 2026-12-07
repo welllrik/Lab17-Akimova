@@ -41,5 +41,6 @@
 — только от того, сколько элементов подошло.
 
 ## Результат
-C:\Users\Mvideo\Documents\Lab17-Akimova\img\img\result-Akimova.png
+<img width="366" height="510" alt="image" src="https://github.com/user-attachments/assets/ca8c222a-1c97-4124-af7c-c7642b6f2ff0" />
+
 
